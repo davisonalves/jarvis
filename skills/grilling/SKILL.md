@@ -1,5 +1,5 @@
 ---
-name: grill-me-about-test-cases
+name: grilling
 description: Stress-test a Jira user story before generating test cases or automation code. Eliminates irrelevant, redundant, and wrong-layer tests.
 ---
 
